@@ -1,0 +1,8 @@
+Package: com.ganbi.nxdump
+Name: NXDump
+Version: 0.2.0
+Architecture: iphoneos-arm64e
+Description: Diagnostic: dumps Nyxian SpringBoard dock/layout internals to the clipboard and nxdump.txt
+Maintainer: Ganbi
+Author: Ganbi
+Section: Tweaks
